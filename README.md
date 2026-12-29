@@ -4,7 +4,7 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 Java Backend Dev | Curious Learner | Turning Ideas into Robust Systems
 ------------------------------
 
-💻 I’m a curious, hands-on developer passionate about **Java backend development**. I’ve happily dabbled in frontend (Node, React) and other languages (C++, JavaScript), but my true interest lies in building clean, **robust systems with Java** that power applications quietly behind the scenes. My proudest build so far is **[Mini-Mart POS](https://github.com/alirehman-x/minimart-pos)** ([live demo](https://frontend-rho-two-14.vercel.app)), a full-stack, role-based system that handles everyday checkout, refunds, store credit and profit tracking, built with **Spring Boot, PostgreSQL and React**.
+💻 I’m a curious, hands-on developer passionate about **Java backend development**. I’ve happily dabbled in frontend (Node, React) and other languages (C++, JavaScript), but my true interest lies in building clean, **robust systems with Java** that power applications quietly behind the scenes. 
 
 * 🌍  I'm proudly based in Pakistan
 * 🎓  Computer Science graduate of **Qurtuba University** (2026) with a 3.86 CGPA
