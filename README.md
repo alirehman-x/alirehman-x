@@ -11,7 +11,7 @@ Java Backend Dev | Exploring AI & blockchain | Open Source Learner
   
 ### 🌱 Current Focus
 
-* 📚 Currently leveling up my **Java skills**, learning **cloud system design and security**, and learning how to design **scalable, reliable applications**
+* 📚 Currently leveling up my **Java skills** and learning how to design **scalable, reliable applications**
 * 🚀 Interested in **full-stack development, AI, and blockchain**
 * 🤝 Looking **connect with other developers**, learn from **mentors**
 * 🌍 Current Goal: get skilled enough to **contribute to open source** and help others
@@ -99,7 +99,7 @@ Java Backend Dev | Exploring AI & blockchain | Open Source Learner
     <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode.svg" width="36" height="36" alt="VS Code" />
   </a>
   <a href="https://www.jetbrains.com/idea/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/intellijidea.svg" width="36" height="36" alt="IntelliJ IDEA" />
+    <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/intellijidea.svg" width="36" height="36" alt="IntelliJ IDEA" />
   </a>
 
 </p>
