@@ -1,16 +1,16 @@
 Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Ali Rehman
 ==================================================================================================================================
- 
-Java Backend Dev | Curious Learner | Turning Ideas into Robust System
+
+Java Backend Dev | Curious Learner | Turning Ideas into Robust Systems
 ------------------------------
- 
+
 💻 I’m a curious, hands-on developer passionate about **Java backend development**. I’ve happily dabbled in frontend (Node, React) and other languages (C++, JavaScript), but my true interest lies in building clean, **robust systems with Java** that power applications quietly behind the scenes. My proudest build so far is **[Mini-Mart POS](https://github.com/alirehman-x/minimart-pos)** ([live demo](https://frontend-rho-two-14.vercel.app)), a full-stack, role-based system that handles everyday checkout, refunds, store credit and profit tracking, built with **Spring Boot, PostgreSQL and React**.
- 
+
 * 🌍  I'm proudly based in Pakistan
-* 🎓  Computer Science graduate of **Qurtuba University** (2026) with 3.86 CGPA. 
+* 🎓  Computer Science graduate of **Qurtuba University** (2026) with a 3.86 CGPA
 * 🥇 Proudly ranked in the **top 8%** of **NSCT 2026** (National Skill Competency Test)
 * ✉️  You can contact me at [alyyrehman](mailto:alyyrehman@gmail.com)
-* 🌐  View my portfolio: [personal-portfolio](https://github.com/alirehman-x/personal-portfolio)
+* 🌐  View my portfolio: [portfolio](https://github.com/alirehman-x/portfolio)
 
 ### Skills
 
@@ -102,7 +102,7 @@ Java Backend Dev | Curious Learner | Turning Ideas into Robust System
 
 ### Socials
 
-<p align="left"><a href="https://discord.com/users/9trogen.x" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" width="32" height="32" /> </picture> </a> <a href="https://www.github.com/RdevAli" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> </picture> </a> <a href="https://www.linkedin.com/in/aly-rehman" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /> </picture> </a> <a href="https://www.stackoverflow.com/users/26659265/ali-rehman" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/stackoverflow-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/stackoverflow.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/stackoverflow.svg" width="32" height="32" /> </picture> </a><a href="https://x.com/iam9trogen" target="_blank" rel="noreferrer">
+<p align="left"><a href="https://discord.com/users/9trogen.x" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" width="32" height="32" /> </picture> </a> <a href="https://www.github.com/alirehman-x" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> </picture> </a> <a href="https://www.linkedin.com/in/aly-rehman" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /> </picture> </a> <a href="https://www.stackoverflow.com/users/26659265/ali-rehman" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/stackoverflow-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/stackoverflow.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/stackoverflow.svg" width="32" height="32" /> </picture> </a><a href="https://x.com/iam9trogen" target="_blank" rel="noreferrer">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" />
@@ -110,6 +110,10 @@ Java Backend Dev | Curious Learner | Turning Ideas into Robust System
   </picture>
 </a>
 </p>
+
+### 📈 Contribution Graph
+
+[![Ali's GitHub contribution graph](https://ghchart.rshah.org/alirehman-x)](https://github.com/alirehman-x)
 
 ## 📜 Certifications  
 
