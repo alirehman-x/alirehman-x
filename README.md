@@ -122,13 +122,6 @@ Here are some of my certifications:
 - [Python Data Structures](https://www.coursera.org/verify/5GDCD5B2DZNY)  
 - [Programming for Everybody (Getting Started with Python)](https://www.coursera.org/verify/LBPDBK4K22DS)  
 
-### 📈 Contribution Activity
-
-[View my **official GitHub contribution graph**](https://github.com/alirehman-x?tab=overview)
-
-
- 
-
 
 ### 🐛 Debug Mode
 
