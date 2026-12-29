@@ -2,7 +2,7 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 ==================================================================================================================================
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&pause=450&duration=2300&color=58A6FF&center=true&vCenter=true&width=560&lines=Java+Backend+Dev;Curious+Learner;Turning+Ideas+into+Robust+Systems" alt="Typing animation: Java Backend Dev, Curious Learner, Turning Ideas into Robust Systems" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&pause=500&duration=2700&color=58A6FF&center=true&vCenter=true&width=560&lines=Java+Backend+Dev;Curious+Learner;Turning+Ideas+into+Robust+Systems" alt="Typing animation: Java Backend Dev, Curious Learner, Turning Ideas into Robust Systems" />
 </p>
 
 💻 I’m a curious, hands-on developer passionate about **Java backend development**. I’ve happily dabbled in frontend (Node, React) and other languages (C++, JavaScript), but my true interest lies in building clean, **robust systems with Java** that power applications quietly behind the scenes. 
