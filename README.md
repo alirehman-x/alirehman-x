@@ -123,7 +123,7 @@ Here are some of my certifications:
 
 ### 📈 Contribution Activity
 
-[![Ali's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=alirehman-x&theme=react-dark&hide_border=true&area=true)](https://github.com/alirehman-x)
+[View my **official GitHub contribution graph**](https://github.com/alirehman-x?tab=overview)
 
 
  
