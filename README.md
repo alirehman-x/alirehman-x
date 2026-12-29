@@ -123,8 +123,8 @@ Here are some of my certifications:
 - [Programming for Everybody (Getting Started with Python)](https://www.coursera.org/verify/LBPDBK4K22DS)  
 
 
-<p align="center"><font size="16" color="white"><b>It works on my machine — and that is the only machine I currently trust.</b></font></p>
-<p align="center"><img src="https://media.tenor.com/FYUH8eMDsVQAAAAM/tnrdiscord-the-new-resistance.gif" alt="Funny Dev Meme" width="520px" /></p>
+<p align="center"><font size="260" color="white"><b>It works on my machine — and that is the only machine I currently trust.</b></font></p>
+<p align="left"><img src="https://media.tenor.com/FYUH8eMDsVQAAAAM/tnrdiscord-the-new-resistance.gif" alt="Funny Dev Meme" width="520px" /></p>
 
 
 
