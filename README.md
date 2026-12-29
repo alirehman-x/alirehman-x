@@ -10,6 +10,7 @@ Passionate Java Backend Dev | Exploring AI & blockchain | Open Source Learner
 * 🎓  Computer Science graduate of **Qurtuba University** (2026) with 3.86 CGPA. 
 * 🥇 Proudly ranked in the **top 8%** of **NSCT 2026** (National Skill Competency Test)
 * ✉️  You can contact me at [alyyrehman](mailto:alyyrehman@gmail.com)
+* 🌐  View my portfolio: [personal-portfolio](https://github.com/alirehman-x/personal-portfolio)
 
 ### Skills
 
