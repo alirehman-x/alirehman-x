@@ -111,11 +111,12 @@ Java Backend Dev | Curious Learner | Turning Ideas into Robust Systems
 </a>
 </p>
 
-### 📈 Contribution Graph
-
-[![Ali's GitHub contribution graph](https://ghchart.rshah.org/alirehman-x)](https://github.com/alirehman-x)
-
 ## 📜 Certifications  
+
+### 📈 Contribution Activity
+
+[![Ali's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=alirehman-x&theme=react-dark&hide_border=true&area=true)](https://github.com/alirehman-x)
+
 
 Here are some of my certifications:
 - [Introduction to Front-End Development](https://www.coursera.org/verify/QFB255CADLNX)  
