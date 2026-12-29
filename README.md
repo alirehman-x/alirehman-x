@@ -113,11 +113,6 @@ Java Backend Dev | Curious Learner | Turning Ideas into Robust Systems
 
 ## 📜 Certifications  
 
-### 📈 Contribution Activity
-
-[![Ali's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=alirehman-x&theme=react-dark&hide_border=true&area=true)](https://github.com/alirehman-x)
-
-
 Here are some of my certifications:
 - [Introduction to Front-End Development](https://www.coursera.org/verify/QFB255CADLNX)  
 - [Introduction to Software Engineering](https://www.coursera.org/verify/XRSZN2POFMG6)
@@ -125,6 +120,12 @@ Here are some of my certifications:
 - [Object Oriented Programming in Java](https://www.coursera.org/verify/IEIA2K7SYTKS)    
 - [Python Data Structures](https://www.coursera.org/verify/5GDCD5B2DZNY)  
 - [Programming for Everybody (Getting Started with Python)](https://www.coursera.org/verify/LBPDBK4K22DS)  
+
+### 📈 Contribution Activity
+
+[![Ali's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=alirehman-x&theme=react-dark&hide_border=true&area=true)](https://github.com/alirehman-x)
+
+
  
 
 
