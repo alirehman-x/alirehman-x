@@ -123,7 +123,9 @@ Here are some of my certifications:
 - [Programming for Everybody (Getting Started with Python)](https://www.coursera.org/verify/LBPDBK4K22DS)  
 
 
-<p align="center"><font size="260" color="white"><b>It works on my machine — and that is the only machine I currently trust.</b></font></p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Comic+Neue&weight=700&size=32&pause=1000&color=58A6FF&center=true&vCenter=true&width=900&lines=It+works+on+my+machine+—+and+that+is+the+only+machine+I+currently+trust." alt="It works on my machine — and that is the only machine I currently trust." />
+</p>
 <p align="left"><img src="https://media.tenor.com/FYUH8eMDsVQAAAAM/tnrdiscord-the-new-resistance.gif" alt="Funny Dev Meme" width="520px" /></p>
 
 
