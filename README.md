@@ -129,10 +129,9 @@ Here are some of my certifications:
  
 
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+### 🐛 Debug Mode
 
-
+> It works on my machine — and that is the only machine I currently trust.
 <img src="https://media.tenor.com/FYUH8eMDsVQAAAAM/tnrdiscord-the-new-resistance.gif" alt="Funny Dev Meme" width="400px" />
 
 
